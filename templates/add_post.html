@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/post.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="page">
+    <h2>New Post</h2>
+    <form class="post-form" method="POST">
+        <input type="text" name="title" placeholder="Title" required>
+        <textarea name="content" placeholder="Write your post..." required></textarea>
+        <button type="submit">Publish</button>
+    </form>
+</div>
+
+{% endblock %}
